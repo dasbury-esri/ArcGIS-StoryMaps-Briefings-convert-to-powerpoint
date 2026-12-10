@@ -7,20 +7,23 @@ confidential: false
 state: active
 health: green
 priority: 1
-next_action: Clean up and prepare for Ideathon presentation
-updated: 2026-12-09
+next_action: "Implement integration plan"
+updated: 2026-12-10
 extra:
   role: owner, collaboration
-  phase: [OWNER: current phase, optional]
+  phase: PowerPoint integration implementation
 ---
 
-# [OWNER: Project title]
+# Briefings to Powerpoint converter
 
 This workspace contains a small converter for turning `briefing_json.json` from an ArcGIS StoryMaps Briefing into a Microsoft PowerPoint-compatible `.pptx` file.
 
 ## Current state
 
-Complete. At least one run produced a workable PPT that was required by conference coordinators after my presentation at the annual 2026 SCGIS Conference.
+The standalone converter has a working CLI and one verified PPTX output, plus
+unit coverage for parsing and normalization. Integration planning is complete
+and implementation is beginning on the ArcGIS StoryMaps
+`davi6569/briefings-convert-to-powerpoint` branch created from `develop`.
 
 ## Done
 
