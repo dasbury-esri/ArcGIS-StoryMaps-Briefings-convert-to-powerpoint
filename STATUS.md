@@ -1,28 +1,26 @@
 ---
 schema_version: 2
-id: [OWNER: stable-slug-set-once-never-changes]
-name: [OWNER: Display name]
+id: ArcGIS-StoryMaps-Briefings-convert-to-powerpoint
+name: Briefings to Powerpoint converter
 domain: work
 confidential: false
-state: [OWNER: active|paused|blocked|done|archived]
-health: [OWNER: green|yellow|red]
-priority: [OWNER: integer]
-next_action: [OWNER: one line — the next concrete step]
-updated: [OWNER: YYYY-MM-DD]
+state: active
+health: green
+priority: 1
+next_action: Clean up and prepare for Ideathon presentation
+updated: 2026-12-09
 extra:
-  role: [OWNER: your role on this project, optional]
+  role: owner, collaboration
   phase: [OWNER: current phase, optional]
 ---
 
 # [OWNER: Project title]
 
-[OWNER: one-paragraph description of what this project is.]
+This workspace contains a small converter for turning `briefing_json.json` from an ArcGIS StoryMaps Briefing into a Microsoft PowerPoint-compatible `.pptx` file.
 
 ## Current state
 
-[OWNER: prose describing where the project is RIGHT NOW. Replace this whole
-section each time the real state changes — it is not a changelog. A reader
-seeing only this section should understand the current situation.]
+Complete. At least one run produced a workable PPT that was required by conference coordinators after my presentation at the annual 2026 SCGIS Conference.
 
 ## Done
 

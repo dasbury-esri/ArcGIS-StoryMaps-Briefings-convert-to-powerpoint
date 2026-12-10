@@ -1,0 +1,16 @@
+{
+  "name": "agsm-convert-to-powerpoint",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "convert": "node scripts/convert-briefing-to-pptx.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "commander": "^14.0.0",
+    "he": "^1.2.0",
+    "node-html-parser": "^7.0.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}
