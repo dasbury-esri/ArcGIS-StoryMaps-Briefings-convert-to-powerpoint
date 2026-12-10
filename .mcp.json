@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "esri-mcp-server-for-developer-documentation": {
+      "type": "http",
+      "url": "https://developers-mcp.arcgis.com/mcp",
+      "tools": ["*"]
+    }
+  }
+}
