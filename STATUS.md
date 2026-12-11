@@ -20,14 +20,18 @@ This workspace contains a small converter for turning `briefing_json.json` from 
 
 ## Current state
 
-The CLI reference deck contains images and video. The browser export is **not
-ready for use in its place**. The supplied browser deck has 33 slides, no
-embedded media, and only the word "Video" where a video should be. PowerPoint
-displayed the cover of a freshly opened, byte-identical copy; the previously
-open window for the original path reported zero slides. Reopening addresses
-that display discrepancy, not the missing content. Browser acceptance still
-requires a fresh export with visible layout, formatted text and media in
-PowerPoint, not just a successful download or slide count.
+The latest browser download has 31 slides, nine embedded pictures, formatted
+lists, and a still image on the video slide. All 13 web links have destinations
+in the file, including the five cards that lost their links when PowerPoint
+repaired the preceding download. macOS Quick Look rendered text or graphics
+on every slide. The CLI deck remains a reference for playable video; the
+browser download contains no video file.
+
+The browser export is **not yet accepted in Microsoft PowerPoint**. A native
+open without repair and a fresh five-slide mixed-media download are still
+needed. That second download must be checked for its chart, both 2D maps,
+all five gallery images, the 3D scene, and the embed. A portal thumbnail
+does not verify that a map shows its authored viewpoint.
 
 The workspace prompt `plan-briefingJsonToPptx.prompt.md` was migrated to a
 workspace skill for Agent Customizations. Static validation confirmed valid
