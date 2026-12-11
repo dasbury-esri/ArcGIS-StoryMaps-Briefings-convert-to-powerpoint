@@ -7,7 +7,7 @@ confidential: false
 state: active
 health: green
 priority: 1
-next_action: "Implement integration plan"
+next_action: "Run a fresh browser PPTX acceptance export and complete static map rendering"
 updated: 2026-12-10
 extra:
   role: owner, collaboration
@@ -20,10 +20,17 @@ This workspace contains a small converter for turning `briefing_json.json` from 
 
 ## Current state
 
-The standalone converter has a working CLI and one verified PPTX output, plus
-unit coverage for parsing and normalization. Integration planning is complete
-and implementation is beginning on the ArcGIS StoryMaps
-`davi6569/briefings-convert-to-powerpoint` branch created from `develop`.
+The standalone converter has a working CLI and one verified PPTX output. The
+ArcGIS StoryMaps implementation branch
+`davi6569/briefings-to-powepoint` now has builder and viewer export entry points,
+a tested PPTX package writer, and a recovered local development server. The test
+Briefing loads successfully after a clean restart with script-embed compilation
+disabled and the branch refreshed from `develop`.
+The workspace prompt `plan-briefingJsonToPptx.prompt.md` was migrated to a
+workspace skill for Agent Customizations. Static validation confirmed valid
+frontmatter, matching skill name and folder, explicit-invocation behavior, and
+an unchanged prompt body. Runtime skill discovery is pending in a new harness
+session.
 
 ## Done
 

@@ -1,3 +1,9 @@
+---
+name: plan-briefing-json-to-pptx
+description: Plan a local Node.js converter that turns a StoryMaps Briefing JSON export into a Microsoft PowerPoint .pptx.
+disable-model-invocation: true
+---
+
 ## Plan: Briefing JSON to PPTX
 
 Yes, this ArcGIS StoryMaps Briefing JSON can be converted into a Microsoft PowerPoint-compatible `.pptx`. The recommended approach is a local Node.js CLI converter that parses the briefing graph, resolves local media from `resources/`, maps StoryMaps slide layouts to fixed PowerPoint templates, and writes a generated deck plus a validation report. A v1 should prioritize faithful content/order and good visual approximation over exact StoryMaps theme parity.
