@@ -38,3 +38,8 @@ Temporary Items
 # project
 node_modules/
 output/
+
+# Artifacts
+*.log
+*.tmp
+/artifacts
