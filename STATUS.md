@@ -20,12 +20,15 @@ This workspace contains a small converter for turning `briefing_json.json` from 
 
 ## Current state
 
-The standalone converter has a working CLI and one verified PPTX output. The
-ArcGIS StoryMaps implementation branch
-`davi6569/briefings-to-powepoint` now has builder and viewer export entry points,
-a tested PPTX package writer, and a recovered local development server. The test
-Briefing loads successfully after a clean restart with script-embed compilation
-disabled and the branch refreshed from `develop`.
+The CLI reference deck contains images and video. The browser export is **not
+ready for use in its place**. The supplied browser deck has 33 slides, no
+embedded media, and only the word "Video" where a video should be. PowerPoint
+displayed the cover of a freshly opened, byte-identical copy; the previously
+open window for the original path reported zero slides. Reopening addresses
+that display discrepancy, not the missing content. Browser acceptance still
+requires a fresh export with visible layout, formatted text and media in
+PowerPoint, not just a successful download or slide count.
+
 The workspace prompt `plan-briefingJsonToPptx.prompt.md` was migrated to a
 workspace skill for Agent Customizations. Static validation confirmed valid
 frontmatter, matching skill name and folder, explicit-invocation behavior, and
